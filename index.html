@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#171717">
+  <title>AS Prints | Digital Printing Tools</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#" aria-label="AS Prints home"><span class="brand-mark">AS</span><span><b>AS PRINTS</b><small>Digital Printing Tools</small></span></a>
+  <button class="menu-btn" id="menuBtn" aria-label="Toggle navigation">☰</button>
+  <nav id="nav">
+    <a href="#tools">Tools</a><a href="#customer">Customer Portal</a><a href="#admin">Admin</a><a href="#help">Help</a>
+  </nav>
+</header>
+<main>
+  <section class="hero">
+    <div class="hero-copy">
+      <span class="eyebrow">MAMBURAO · OCCIDENTAL MINDORO</span>
+      <h1>Printing made <em>easier.</em></h1>
+      <p>Prepare your photos, documents and print layouts with simple tools from AS Prints.</p>
+      <a class="primary-btn" href="#tools">Explore tools <span>→</span></a>
+    </div>
+    <div class="hero-art" aria-hidden="true"><div class="paper paper-back"></div><div class="paper paper-front"><div class="photo-grid"><i></i><i></i><i></i><i></i></div><div class="paper-lines"></div></div><span class="hero-stamp">PRINT<br>READY</span></div>
+  </section>
+
+  <section class="section" id="tools">
+    <div class="section-heading"><div><span class="eyebrow">YOUR WORKSPACE</span><h2>Explore tools</h2><p>Choose a tool to get started. Your files are processed in your browser.</p></div></div>
+    <div class="tool-grid">
+      <button class="tool-card" data-view="id"><span class="tool-icon">▣</span><b>ID Picture Maker</b><small>Crop, size and arrange ID photos.</small><span class="card-link">Open tool →</span></button>
+      <button class="tool-card" data-view="photo"><span class="tool-icon">▧</span><b>Photo Layout Builder</b><small>Arrange several photos on one sheet.</small><span class="card-link">Open tool →</span></button>
+      <button class="tool-card" data-view="resume"><span class="tool-icon">▤</span><b>Resume Builder</b><small>Create a clean resume for printing.</small><span class="card-link">Open tool →</span></button>
+      <button class="tool-card" data-view="docs"><span class="tool-icon">▥</span><b>Document Helper</b><small>Prepare simple letters and forms.</small><span class="card-link">Open tool →</span></button>
+      <button class="tool-card" data-view="calculator"><span class="tool-icon">₱</span><b>Printing Calculator</b><small>Estimate printing costs instantly.</small><span class="card-link">Open tool →</span></button>
+      <button class="tool-card" data-view="portal"><span class="tool-icon">⇧</span><b>Customer File Portal</b><small>Prepare an order and attach files.</small><span class="card-link">Open tool →</span></button>
+    </div>
+  </section>
+
+  <section class="workspace section hidden" id="workspace">
+    <div class="workspace-head"><div><span class="eyebrow">AS PRINTS WORKSPACE</span><h2 id="workspaceTitle">Tool</h2></div><button class="ghost-btn" id="backTools">← All tools</button></div>
+    <div id="toolContent"></div>
+  </section>
+
+  <section class="section portal-strip" id="customer"><div><span class="eyebrow">FOR CUSTOMERS</span><h2>Prepare your print order.</h2><p>Use the customer portal to write your instructions and prepare files before visiting the shop.</p></div><button class="primary-btn" data-view="portal">Open customer portal →</button></section>
+  <section class="section admin-section" id="admin"><div class="section-heading"><div><span class="eyebrow">STORE WORKSPACE</span><h2>Order desk</h2><p>Local order list for this browser. Connect a shared backend for multi-device use.</p></div><button class="secondary-btn" id="refreshOrders">Refresh orders</button></div><div id="ordersList" class="orders-list"></div></section>
+  <section class="section help-section" id="help"><span class="eyebrow">NEED HELP?</span><h2>Visit AS Prints</h2><p>Brgy. 4, National Road, in front of Mamburao LGU, Mamburao, Occidental Mindoro.</p><p class="muted">This is an independent AS Prints tool portal. Always confirm final print dimensions and colors with the shop before production.</p></section>
+</main>
+<footer><b>AS PRINTS</b><span>Prepare. Print. Enjoy.</span><small>© <span id="year"></span> AS Prints</small></footer>
+<div id="toast" class="toast" role="status"></div>
+<script src="app.js"></script>
+</body>
+</html>
